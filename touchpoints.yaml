@@ -1,11 +1,15 @@
 # =============================================================================
-# touchpoints.yaml — CR-AM-13 Phase 2 DRAFT v0.1.1 (mirror record)
+# touchpoints.yaml — CR-AM-13 v0.1.2-draft (mirror record; Operations v3 criterion remap)
 # Handshake & Touchpoint Model: Digital Transformation Operationalized ↔ Operations
 # Contract: maturity-touchpoint-contract v0.1.0-draft (technehub-labs/dea-metamodel)
 # =============================================================================
+#
+# Operations v3 remap (CR-OM-01): `theirs:` criterion ids updated to the
+# Operations v3 register (nine dimensions, D01..D09). Mapping table:
+# Assessment-Models/maturity-model-operations, migrations/v2-to-v3-map.yaml.
 id: dea:touchpoints-digital-transformation-operationalized-v1
 repo_id: maturity-model-digital-transformation-operationalized
-version: 0.1.1-draft
+version: 0.1.2-draft
 status: draft
 metamodel_version: 1.0.0
 description: >-
@@ -28,8 +32,8 @@ touchpoints:
   mapping_type: feeds
   summary: >-
     This model's strategy (d2c1), target operating model design (d5c2) and
-    operations-dimension evidence (d4c2, d4c10, d4c11) feed the peer's D6 and
-    D5/D1 criteria. Shared evidence is single-assessed once and cited by both
+    operations-dimension evidence (d4c2, d4c10, d4c11) feed the peer's Operating Model (D01), Governance & Resilience
+    (D08), Service-level (D04) and Value-stream (D03) criteria. Shared evidence is single-assessed once and cited by both
     models.
   overlap_resolution: >-
     Transformation strategy, business model and TOM DESIGN are assessed HERE
@@ -38,18 +42,18 @@ touchpoints:
     autonomous-operations' domain.
   criteria_mapping:
   - ours: d2c1              # Customer/ecosystem-centric digital strategy
-    theirs: OPS-D6-SD1-C01
+    theirs: OPS-D01-SD04-C01    # was OPS-D6-SD1-C01
   - ours: d5c2              # Target operating model & org design
-    theirs: OPS-D6-SD2-C04
+    theirs: OPS-D01-SD01-C01    # was OPS-D6-SD2-C04
     note: TOM design ours; ops execution of the TOM theirs
   - ours: d4c10             # Incident response & resilience testing
-    theirs: OPS-D5-SD2-C03
+    theirs: OPS-D08-SD05-C01    # was OPS-D5-SD2-C03
     note: shared evidence, single assessment
   - ours: d4c2              # Closed-loop assurance & SLOs
-    theirs: OPS-D5-SD4-C10
+    theirs: OPS-D04-SD04-C02    # was OPS-D5-SD4-C10
     note: shared evidence, single assessment
   - ours: d4c11             # Performance & flow management
-    theirs: OPS-D1-SD1-C02
+    theirs: OPS-D03-SD01-C02    # was OPS-D1-SD1-C02
     note: >-
       DORA/flow telemetry shared; customer-visible delivery outcomes assessed
       by services-delivery.
